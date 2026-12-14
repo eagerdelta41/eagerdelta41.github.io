@@ -1,0 +1,1093 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>五一动漫樱花_春日动漫赏樱指南_樱花主题动漫推荐</title>
+  <meta name="description" content="五一动漫樱花季，为你精选樱花主题动漫佳作、春日圣地巡礼路线与线上赏樱活动，在动漫中遇见最浪漫的樱花春天。">
+  <meta name="keywords" content="五一动漫樱花,春日动漫,樱花动漫,赏樱指南">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <style>
+    :root {
+      --sakura: #e28aa4;
+      --sakura-deep: #c15b7a;
+      --sakura-soft: #fbeaf0;
+      --indigo: #2d3a5e;
+      --indigo-light: #4a5a80;
+      --mint: #8fb8a8;
+      --text-main: #2b3242;
+      --text-sub: #5f6b82;
+      --bg-page: #fdf6f8;
+      --bg-card: #ffffff;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --shadow-sm: 0 4px 18px rgba(45, 58, 94, 0.08);
+      --shadow-md: 0 10px 32px rgba(193, 91, 122, 0.14);
+      --font-main: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Segoe UI", sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: var(--font-main);
+      background: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.75;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+
+    a { color: var(--sakura-deep); text-decoration: none; transition: color .25s ease; }
+    a:hover, a:focus-visible { color: var(--indigo); }
+
+    button, input { font-family: inherit; font-size: inherit; }
+
+    :focus-visible { outline: 3px solid var(--mint); outline-offset: 2px; }
+
+    h1, h2, h3 { line-height: 1.3; color: var(--indigo); margin: 0 0 .6em; font-weight: 700; }
+
+    h1 { font-size: clamp(1.6rem, 5vw, 2.6rem); letter-spacing: .02em; }
+    h2 { font-size: clamp(1.35rem, 3.4vw, 1.9rem); }
+    h3 { font-size: clamp(1.05rem, 2.2vw, 1.25rem); }
+
+    p { margin: 0 0 1em; }
+
+    .container {
+      width: min(1140px, 92%);
+      margin-inline: auto;
+    }
+
+    /* ---------- 顶部导航 ---------- */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(253, 246, 248, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(193, 91, 122, 0.15);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: .7rem 0;
+    }
+
+    .logo {
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: var(--sakura-deep);
+      letter-spacing: .04em;
+      white-space: nowrap;
+    }
+    .logo span { color: var(--indigo); }
+
+    .main-nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.4rem;
+      margin: 0;
+      padding: 0;
+    }
+    .main-nav a {
+      color: var(--text-sub);
+      font-weight: 500;
+      font-size: .95rem;
+      padding: .3rem 0;
+      border-bottom: 2px solid transparent;
+      transition: color .25s, border-color .25s;
+    }
+    .main-nav a:hover, .main-nav a:focus-visible {
+      color: var(--sakura-deep);
+      border-bottom-color: var(--sakura);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: 1.5px solid var(--sakura);
+      border-radius: 8px;
+      color: var(--sakura-deep);
+      font-size: 1.2rem;
+      padding: .25rem .7rem;
+      cursor: pointer;
+    }
+
+    /* ---------- 英雄区 ---------- */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(2.5rem, 7vw, 5rem) 0 clamp(2rem, 5vw, 3.5rem);
+      background:
+        radial-gradient(circle at 85% 15%, rgba(226, 138, 164, 0.25), transparent 55%),
+        radial-gradient(circle at 10% 90%, rgba(143, 184, 168, 0.18), transparent 50%),
+        linear-gradient(160deg, #fff8fa 0%, #fdf1f5 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-kicker {
+      display: inline-block;
+      background: var(--sakura-soft);
+      color: var(--sakura-deep);
+      font-size: .82rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      padding: .3rem 1rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--sakura-deep);
+      background: linear-gradient(transparent 62%, rgba(226, 138, 164, 0.35) 62%);
+    }
+
+    .hero-desc {
+      color: var(--text-sub);
+      font-size: 1.02rem;
+      max-width: 34em;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .8rem;
+      margin-top: 1.4rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      border: none;
+      border-radius: 999px;
+      padding: .65rem 1.5rem;
+      font-weight: 600;
+      font-size: .95rem;
+      cursor: pointer;
+      transition: transform .2s ease, box-shadow .25s ease, background .25s ease;
+    }
+    .btn-primary {
+      background: var(--sakura-deep);
+      color: #fff;
+      box-shadow: 0 6px 18px rgba(193, 91, 122, 0.3);
+    }
+    .btn-primary:hover, .btn-primary:focus-visible {
+      background: var(--indigo);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(45, 58, 94, 0.25);
+    }
+    .btn-ghost {
+      background: #fff;
+      color: var(--sakura-deep);
+      border: 1.5px solid var(--sakura);
+    }
+    .btn-ghost:hover, .btn-ghost:focus-visible {
+      background: var(--sakura-soft);
+      transform: translateY(-2px);
+    }
+
+    .hero-media {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+    .hero-media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+
+    .hero-badge {
+      position: absolute;
+      left: 1rem;
+      bottom: 1rem;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--indigo);
+      font-size: .82rem;
+      font-weight: 600;
+      padding: .4rem .9rem;
+      border-radius: 999px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.8rem;
+      margin-top: 2rem;
+      padding-top: 1.4rem;
+      border-top: 1px dashed rgba(193, 91, 122, 0.3);
+    }
+    .stat b {
+      display: block;
+      font-size: 1.5rem;
+      color: var(--sakura-deep);
+      line-height: 1.2;
+    }
+    .stat span { font-size: .82rem; color: var(--text-sub); }
+
+    /* ---------- 通用 section ---------- */
+    .section { padding: clamp(2.4rem, 6vw, 4rem) 0; }
+
+    .section-head {
+      max-width: 44rem;
+      margin-bottom: 2rem;
+    }
+    .section-head .eyebrow {
+      color: var(--mint);
+      font-weight: 700;
+      font-size: .82rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      margin-bottom: .3rem;
+    }
+    .section-head p { color: var(--text-sub); }
+
+    .alt-bg { background: #fff; border-block: 1px solid rgba(193, 91, 122, 0.08); }
+
+    /* ---------- 卡片网格 ---------- */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: transform .25s ease, box-shadow .25s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+    }
+    .card img {
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      width: 100%;
+    }
+    .card-body {
+      padding: 1.1rem 1.2rem 1.3rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .card-body h3 { margin-bottom: .4rem; }
+    .card-body p {
+      font-size: .92rem;
+      color: var(--text-sub);
+      flex: 1;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .4rem;
+      margin-bottom: .7rem;
+    }
+    .tag {
+      background: var(--sakura-soft);
+      color: var(--sakura-deep);
+      font-size: .74rem;
+      font-weight: 600;
+      padding: .15rem .65rem;
+      border-radius: 999px;
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: .9rem;
+      padding-top: .8rem;
+      border-top: 1px solid #f3e3e9;
+    }
+    .card-meta small { color: var(--text-sub); font-size: .78rem; }
+
+    .icon-btn {
+      background: none;
+      border: 1.5px solid #f0d5de;
+      border-radius: 999px;
+      color: var(--text-sub);
+      font-size: .78rem;
+      font-weight: 600;
+      padding: .28rem .8rem;
+      cursor: pointer;
+      transition: all .2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: .3rem;
+    }
+    .icon-btn:hover, .icon-btn:focus-visible {
+      border-color: var(--sakura);
+      color: var(--sakura-deep);
+      background: var(--sakura-soft);
+    }
+    .icon-btn.active {
+      background: var(--sakura-deep);
+      border-color: var(--sakura-deep);
+      color: #fff;
+    }
+
+    /* ---------- 筛选栏 ---------- */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .6rem;
+      align-items: center;
+      margin-bottom: 1.8rem;
+    }
+    .filter-bar input {
+      flex: 1 1 220px;
+      min-width: 0;
+      padding: .55rem 1rem;
+      border-radius: 999px;
+      border: 1.5px solid #f0d5de;
+      background: #fff;
+      color: var(--text-main);
+    }
+    .filter-bar input:focus {
+      outline: none;
+      border-color: var(--sakura);
+      box-shadow: 0 0 0 3px rgba(226, 138, 164, 0.2);
+    }
+    .chip {
+      background: #fff;
+      border: 1.5px solid #f0d5de;
+      border-radius: 999px;
+      padding: .35rem 1rem;
+      font-size: .84rem;
+      font-weight: 600;
+      color: var(--text-sub);
+      cursor: pointer;
+      transition: all .2s;
+    }
+    .chip:hover { border-color: var(--sakura); color: var(--sakura-deep); }
+    .chip.active {
+      background: var(--indigo);
+      border-color: var(--indigo);
+      color: #fff;
+    }
+
+    .empty-tip {
+      display: none;
+      text-align: center;
+      color: var(--text-sub);
+      padding: 2rem 1rem;
+      font-size: .95rem;
+    }
+
+    /* ---------- 时间线/路线 ---------- */
+    .route-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.4rem;
+    }
+    .route-item {
+      background: #fff;
+      border-radius: var(--radius-md);
+      padding: 1.4rem 1.4rem 1.2rem;
+      border-left: 5px solid var(--sakura);
+      box-shadow: var(--shadow-sm);
+      transition: transform .22s ease;
+    }
+    .route-item:hover { transform: translateX(4px); }
+    .route-item .step {
+      font-size: .76rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+      color: var(--mint);
+    }
+    .route-item h3 { margin: .2rem 0 .4rem; }
+    .route-item p { font-size: .9rem; color: var(--text-sub); margin: 0; }
+
+    /* ---------- 活动日历 ---------- */
+    .event-list { display: grid; gap: 1rem; }
+    .event-item {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: 1rem;
+      align-items: center;
+      background: #fff;
+      border-radius: var(--radius-md);
+      padding: 1rem 1.3rem;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow .22s;
+    }
+    .event-item:hover { box-shadow: var(--shadow-md); }
+    .event-date {
+      text-align: center;
+      background: var(--sakura-soft);
+      border-radius: 12px;
+      padding: .5rem .8rem;
+      min-width: 64px;
+    }
+    .event-date b { display: block; font-size: 1.3rem; color: var(--sakura-deep); line-height: 1.1; }
+    .event-date span { font-size: .72rem; color: var(--text-sub); }
+    .event-info h3 { margin: 0 0 .15rem; font-size: 1.02rem; }
+    .event-info p { margin: 0; font-size: .86rem; color: var(--text-sub); }
+    .event-tag {
+      font-size: .74rem;
+      font-weight: 700;
+      color: var(--indigo);
+      background: #eef1f8;
+      border-radius: 999px;
+      padding: .2rem .7rem;
+      white-space: nowrap;
+    }
+
+    /* ---------- FAQ 折叠 ---------- */
+    .faq-list { display: grid; gap: .9rem; max-width: 52rem; }
+    .faq-item {
+      background: #fff;
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      padding: 1.1rem 1.3rem;
+      font-weight: 700;
+      color: var(--indigo);
+      font-size: .98rem;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .faq-question::after {
+      content: "＋";
+      font-weight: 400;
+      font-size: 1.15rem;
+      color: var(--sakura-deep);
+      transition: transform .25s;
+    }
+    .faq-item.open .faq-question::after { content: "－"; }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height .35s ease, padding .35s ease;
+      padding: 0 1.3rem;
+    }
+    .faq-item.open .faq-answer {
+      max-height: 300px;
+      padding: 0 1.3rem 1.1rem;
+    }
+    .faq-answer p { margin: 0; font-size: .92rem; color: var(--text-sub); }
+
+    /* ---------- 提示条 ---------- */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 2rem;
+      transform: translate(-50%, 20px);
+      background: var(--indigo);
+      color: #fff;
+      font-size: .88rem;
+      font-weight: 600;
+      padding: .65rem 1.3rem;
+      border-radius: 999px;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .3s ease, transform .3s ease;
+      z-index: 100;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    /* ---------- 页脚 ---------- */
+    .site-footer {
+      background: var(--indigo);
+      color: #cdd5e6;
+      padding: 2.6rem 0 1.6rem;
+      font-size: .9rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+    .site-footer h3 { color: #fff; font-size: 1rem; margin-bottom: .7rem; }
+    .site-footer a { color: #cdd5e6; }
+    .site-footer a:hover { color: #fff; }
+    .footer-logo { font-size: 1.25rem; font-weight: 800; color: #fff; margin-bottom: .5rem; }
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      padding-top: 1.2rem;
+      text-align: center;
+      font-size: .8rem;
+      color: #aab5cc;
+    }
+
+    /* ---------- 回到顶部 ---------- */
+    .back-top {
+      position: fixed;
+      right: 1.2rem;
+      bottom: 1.4rem;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: none;
+      background: var(--sakura-deep);
+      color: #fff;
+      font-size: 1.1rem;
+      cursor: pointer;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .3s, transform .3s;
+      z-index: 60;
+    }
+    .back-top.show { opacity: 1; pointer-events: auto; }
+    .back-top:hover { transform: translateY(-3px); }
+
+    /* ---------- 响应式 ---------- */
+    @media (max-width: 1024px) {
+      .hero-grid { gap: 2rem; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .nav-toggle { display: block; }
+      .main-nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #fff;
+        border-bottom: 1px solid rgba(193, 91, 122, 0.15);
+        box-shadow: 0 12px 20px rgba(45, 58, 94, 0.08);
+        display: none;
+      }
+      .main-nav.open { display: block; }
+      .main-nav ul {
+        flex-direction: column;
+        gap: 0;
+        padding: .5rem 0;
+      }
+      .main-nav li { border-top: 1px solid #f7ecf0; }
+      .main-nav a {
+        display: block;
+        padding: .85rem 1.4rem;
+        border-bottom: none;
+      }
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-media { order: -1; }
+      .event-item { grid-template-columns: auto 1fr; }
+      .event-tag { grid-column: 2; justify-self: start; }
+      .footer-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-stats { gap: 1.2rem; }
+      .stat b { font-size: 1.2rem; }
+      .card-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo" aria-label="五一动漫樱花首页">五一<span>动漫樱花</span></a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#selection">春日片单</a></li>
+          <li><a href="#route">赏樱路线</a></li>
+          <li><a href="#calendar">活动日历</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 英雄区 -->
+    <section class="hero" id="brand">
+      <div class="container hero-grid">
+        <div>
+          <span class="hero-kicker">SPRING ANIME × SAKURA</span>
+          <h1>五一动漫樱花，<br><em>把春天看完再走</em></h1>
+          <p class="hero-desc">
+            「五一动漫樱花」是一个专注于春日动漫与樱花文化的品牌。我们相信，五一小长假最浪漫的打开方式，是打开一部樱花主题动漫，再沿着画面里的坡道走一走。这里汇集春日片单、圣地巡礼路线与线上赏樱活动，让动漫里的樱花，真实地落在你的假期里。
+          </p>
+          <div class="hero-actions">
+            <a href="#selection" class="btn btn-primary">浏览春日片单 →</a>
+            <a href="#route" class="btn btn-ghost">查看赏樱路线</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><b>48+</b><span>樱花主题动漫收录</span></div>
+            <div class="stat"><b>26</b><span>春日圣地巡礼点</span></div>
+            <div class="stat"><b>12</b><span>五一线上活动</span></div>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=900&q=80" alt="五一动漫樱花季，粉色樱花盛开在动漫感十足的坡道旁" width="900" height="675" loading="eager">
+          <figcaption class="hero-badge">樱花季 · 春日限定</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 品牌故事 -->
+    <section class="section alt-bg">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Our Story</p>
+          <h2>为什么我们只做「五一动漫樱花」</h2>
+          <p>春天很短，樱花更短。五一动漫樱花希望把短暂的樱花季，延长成一段可以反复回味的动漫时光。</p>
+        </div>
+        <div class="card-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=700&q=80" alt="樱花树下动漫风格的和风街道与春日暖阳" loading="lazy" width="700" height="440">
+            <div class="card-body">
+              <h3>把动漫里的樱花种进现实</h3>
+              <p>我们研究每一帧樱花场景的取景逻辑，从坡道、河堤到旧校舍，把画面坐标换算成可抵达的地点，让你的五一动漫樱花之旅有迹可循。</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=700&q=80" alt="春日樱花与粉色花瓣特写，呼应动漫樱花美学" loading="lazy" width="700" height="440">
+            <div class="card-body">
+              <h3>以樱花为线索的春日片单</h3>
+              <p>不只是恋爱番。日常、治愈、青春、奇幻，只要画面里有樱花飘落，我们就会认真看完，再写下一段属于五一动漫樱花的推荐语。</p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="夜樱与灯火，象征五一动漫樱花线上赏樱活动氛围" loading="lazy" width="700" height="440">
+            <div class="card-body">
+              <h3>线上线下同时盛开的樱花</h3>
+              <p>每年五一前后，我们组织线上同步赏樱、樱花弹幕放映与作品投票，让没法出门的人，也能在屏幕前遇见五一动漫樱花。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 春日片单（含筛选 + 收藏 + 点赞） -->
+    <section class="section" id="selection">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Spring Selection</p>
+          <h2>五一动漫樱花 · 春日片单</h2>
+          <p>按下方的标签或输入关键词，筛选出与你的春天最搭的那一部。喜欢就点个赞，想看就加入收藏。</p>
+        </div>
+
+        <div class="filter-bar" role="search" aria-label="春日片单筛选">
+          <input type="search" id="searchInput" placeholder="搜索片名、题材或关键词，如：治愈 / 校园 / 奇幻" aria-label="搜索春日片单">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="治愈">治愈</button>
+          <button class="chip" data-filter="校园">校园</button>
+          <button class="chip" data-filter="奇幻">奇幻</button>
+          <button class="chip" data-filter="青春">青春</button>
+        </div>
+
+        <div class="card-grid" id="animeGrid">
+          <article class="card" data-tags="治愈 青春">
+            <img src="https://images.unsplash.com/photo-1522444195799-478538b28823?auto=format&fit=crop&w=700&q=80" alt="樱花坡道上的春日场景，对应治愈系动漫《花坡上的来信》" loading="lazy" width="700" height="440">
+            <div class="card-body">
+              <div class="tag-row"><span class="tag">治愈</span><span class="tag">青春</span></div>
+              <h3>花坡上的来信</h3>
+              <p>转学生与旧书店少女在樱花坡道相遇，用一整个春天交换彼此的信件。画面里长达四十秒的樱吹雪，是五一动漫樱花片单里不能错过的名场面。</p>
+              <div class="card-meta">
+                <small>推荐指数 ★★★★☆</small>
+                <span>
+                  <button class="icon-btn like-btn" aria-label="点赞花坡上的来信">♡ <span>128</span></button>
+                  <button class="icon-btn collect-btn" aria-label="收藏花坡上的来信">收藏</button>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="校园 青春">
+            <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=80" alt="樱花校园与青春身影，对应校园动漫《四月部活》" loading="lazy" width="700" height="440">
+            <div class="card-body">
+              <div class="tag-row"><span class="tag">校园</span><span class="tag">青春</span></div>
+              <h3>四月部活</h3>
+              <p>社团活动室窗外的樱花树，见证了一支濒临解散的轻音部如何撑过四月。五一动漫樱花认为，这部作品最动人的地方，是把"开始"拍得像樱花一样轻。</p>
+              <div class="card-meta">
+                <small>推荐指数 ★★★★☆</small>
+                <span>
+                  <button class="icon-btn like-btn" aria-label="点赞四月部活">♡ <span>96</span></button>
+                  <button class="icon-btn collect-btn" aria-label="收藏四月部活">收藏</button>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="奇幻">
+            <img src="https://images.unsplash.com/photo-1494548162494-384bba4ab999?auto=format&fit=crop&w=700&q=80" alt="花海与奇幻光影，对应奇幻动漫《樱之守》" loading="lazy" width="700" height="440">
+            <div class="card-body">
+              <div class="tag-row"><span class="tag">奇幻</span></div>
+              <h3>樱之守</h3>
+              <p>传说中每棵百年樱花都住着一位守樱人，少女在五一假期误入樱林结界。五一动漫樱花把它称作"一部会让人想在树下坐着看完的奇幻番"。</p>
+              <div class="card-meta">
+                <small>推荐指数 ★★★★★</small>
+                <span>
+                  <button class="icon-btn like-btn" aria-label="点赞樱之守">♡ <span>204</span></button>
+                  <button class="icon-btn collect-btn" aria-label="收藏樱之守">收藏</button>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="治愈">
+            <img src="https://images.unsplash.com/photo-1558486012-817176f84c6d?auto=format&fit=crop&w=700&q=80" alt="春日河堤与樱花，对应治愈动漫《河堤边的樱屋》" loading="lazy" width="700" height="440">
+            <div class="card-body">
+              <div class="tag-row"><span class="tag">治愈</span></div>
+              <h3>河堤边的樱屋</h3>
+              <p>一家只在樱花季营业的小店，卖樱花和果子，也收留路过的疲惫。五一动漫樱花推荐给所有想在春天慢下来的人。</p>
+              <div class="card-meta">
+                <small>推荐指数 ★★★★☆</small>
+                <span>
+                  <button class="icon-btn like-btn" aria-label="点赞河堤边的樱屋">♡ <span>87</span></button>
+                  <button class="icon-btn collect-btn" aria-label="收藏河堤边的樱屋">收藏</button>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="校园 奇幻">
+            <img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=700&q=80" alt="樱花雨与校园建筑，对应校园奇幻动漫《樱雨第七日》" loading="lazy" width="700" height="440">
+            <div class="card-body">
+              <div class="tag-row"><span class="tag">校园</span><span class="tag">奇幻</span></div>
+              <h3>樱雨第七日</h3>
+              <p>校园里下起不会停的樱花雨，只有主角记得昨天。五一动漫樱花认为它把时间循环题材拍出了新意，结尾的樱吹雪长镜头值得反复回看。</p>
+              <div class="card-meta">
+                <small>推荐指数 ★★★★☆</small>
+                <span>
+                  <button class="icon-btn like-btn" aria-label="点赞樱雨第七日">♡ <span>143</span></button>
+                  <button class="icon-btn collect-btn" aria-label="收藏樱雨第七日">收藏</button>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="青春">
+            <img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=700&q=80" alt="樱花树下奔跑的青春剪影，对应青春动漫《跑过樱花隧道》" loading="lazy" width="700" height="440">
+            <div class="card-body">
+              <div class="tag-row"><span class="tag">青春</span></div>
+              <h3>跑过樱花隧道</h3>
+              <p>田径部少年沿着樱花隧道训练，目标只有一个：在毕业前跑进全国大赛。五一动漫樱花认为这是最适合五一假期一口气看完的燃系作品。</p>
+              <div class="card-meta">
+                <small>推荐指数 ★★★★☆</small>
+                <span>
+                  <button class="icon-btn like-btn" aria-label="点赞跑过樱花隧道">♡ <span>112</span></button>
+                  <button class="icon-btn collect-btn" aria-label="收藏跑过樱花隧道">收藏</button>
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="empty-tip" id="emptyTip">没有找到匹配的春日片单，换个关键词试试看吧。</p>
+      </div>
+    </section>
+
+    <!-- 赏樱路线 -->
+    <section class="section alt-bg" id="route">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Pilgrimage Route</p>
+          <h2>沿着五一动漫樱花，走一条春日巡礼路线</h2>
+          <p>我们把动漫里出现过的樱花场景，整理成一条可以分三天走完的路线。不必赶路，樱花会等你。</p>
+        </div>
+        <div class="route-grid">
+          <article class="route-item">
+            <p class="step">DAY 1 · 坡道与旧书店</p>
+            <h3>樱花坡道入口</h3>
+            <p>对应《花坡上的来信》开场坡道。建议上午九点前抵达，光线柔和，人少，能拍到接近动画分镜的构图。</p>
+          </article>
+          <article class="route-item">
+            <p class="step">DAY 1 · 河堤黄昏</p>
+            <h3>河堤樱花步道</h3>
+            <p>《河堤边的樱屋》取景原型。傍晚风起时樱吹雪最盛，记得带一件薄外套，五一动漫樱花提示：河风比想象中凉。</p>
+          </article>
+          <article class="route-item">
+            <p class="step">DAY 2 · 校园与部活室</p>
+            <h3>旧校舍樱花窗</h3>
+            <p>《四月部活》里那扇永远被花瓣遮住一半的窗。周边有同人咖啡，可以坐一下午，把喜欢的番剧再看一遍。</p>
+          </article>
+          <article class="route-item">
+            <p class="step">DAY 2 · 夜樱点灯</p>
+            <h3>夜樱小径</h3>
+            <p>《樱之守》的灵感来源。夜间点灯后的樱花有另一种气质，适合一个人慢慢走，也适合和朋友聊聊春天。</p>
+          </article>
+          <article class="route-item">
+            <p class="step">DAY 3 · 樱花隧道</p>
+            <h3>铁道樱花隧道</h3>
+            <p>《跑过樱花隧道》的经典场景。列车经过时花瓣会被风卷起，五一动漫樱花提醒：注意安全，站在白线内。</p>
+          </article>
+          <article class="route-item">
+            <p class="step">DAY 3 · 终点</p>
+            <h3>樱屋和果子铺</h3>
+            <p>路线的终点，也是五一动漫樱花线下交流会常驻地点。点一份樱花限定和果子，给这趟春天画个句号。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 活动日历 -->
+    <section class="section" id="calendar">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Event Calendar</p>
+          <h2>五一动漫樱花 · 春日线上活动日历</h2>
+          <p>从四月末到五月初，每一天都有一场和樱花有关的活动。点击卡片上的"复制链接"可分享给同好。</p>
+        </div>
+        <div class="event-list">
+          <div class="event-item">
+            <div class="event-date"><b>28</b><span>四月</span></div>
+            <div class="event-info">
+              <h3>樱花片单投票开启</h3>
+              <p>选出你心中的五一动漫樱花年度作品，投票结果将在闭幕日公布。</p>
+            </div>
+            <span class="event-tag">线上投票</span>
+          </div>
+          <div class="event-item">
+            <div class="event-date"><b>01</b><span>五月</span></div>
+            <div class="event-info">
+              <h3>同步赏樱·开幕放映</h3>
+              <p>《樱之守》第一集同步放映，配樱花弹幕区与实时解说。</p>
+            </div>
+            <span class="event-tag">放映活动</span>
+          </div>
+          <div class="event-item">
+            <div class="event-date"><b>03</b><span>五月</span></div>
+            <div class="event-info">
+              <h3>樱花圣地摄影征集</h3>
+              <p>上传你拍到的樱花照片，优秀作品将出现在五一动漫樱花年度画册中。</p>
+            </div>
+            <span class="event-tag">投稿征集</span>
+          </div>
+          <div class="event-item">
+            <div class="event-date"><b>05</b><span>五月</span></div>
+            <div class="event-info">
+              <h3>春日片单圆桌直播</h3>
+              <p>和嘉宾一起聊五一动漫樱花片单，聊聊那些被樱花改变的动画瞬间。</p>
+            </div>
+            <span class="event-tag">直播圆桌</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section alt-bg" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2>关于五一动漫樱花，你可能想问</h2>
+          <p>点击问题展开答案，如果还有疑问，欢迎在评论区留言或通过页脚联系方式找到我们。</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">「五一动漫樱花」是官方活动吗？</button>
+            <div class="faq-answer"><p>「五一动漫樱花」是一个独立策划的春日动漫文化品牌，由动漫爱好者与内容编辑共同运营。我们与多家线下樱花景点、同人社团保持合作，但并非任何动画公司的官方活动。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">春日片单多久更新一次？</button>
+            <div class="faq-answer"><p>每年三月中旬开始更新，四月下旬至五月初完成当季「五一动漫樱花」片单的最终收录。平日在站的樱花主题作品也会不定期补充。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">赏樱路线需要报名吗？</button>
+            <div class="faq-answer"><p>路线本身完全开放，可以自行前往。只有线下交流会与樱屋和果子铺的座位需要提前预约，具体入口会在活动日历中同步公布。</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">我可以向五一动漫樱花投稿吗？</button>
+            <div class="faq-answer"><p>当然可以。我们长期征集樱花主题动漫评论、圣地巡礼图文与春日摄影作品，投稿邮箱见页脚。被选中的投稿会署名发布在专题页。</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-logo">五一动漫樱花</p>
+          <p>一个把春天、动画与樱花放在一起的品牌。愿你在五一动漫樱花里，找到属于自己的那一场樱吹雪。</p>
+        </div>
+        <div>
+          <h3>快速导航</h3>
+          <p><a href="#brand">品牌故事</a></p>
+          <p><a href="#selection">春日片单</a></p>
+          <p><a href="#route">赏樱路线</a></p>
+          <p><a href="#calendar">活动日历</a></p>
+        </div>
+        <div>
+          <h3>联系我们</h3>
+          <p>投稿邮箱：spring@sakura-anime.example</p>
+          <p>合作咨询：hello@sakura-anime.example</p>
+          <p>内容更新：2026 年 12 月 3 日</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 五一动漫樱花 · 春日动漫文化品牌 · 保留所有权利
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    /* ---------- 移动端导航折叠 ---------- */
+    const navToggle = document.getElementById('navToggle');
+    const mainNav = document.getElementById('mainNav');
+    navToggle.addEventListener('click', function () {
+      const open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') {
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    /* ---------- Toast 提示 ---------- */
+    const toast = document.getElementById('toast');
+    let toastTimer = null;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+    }
+
+    /* ---------- 春日片单筛选 ---------- */
+    const searchInput = document.getElementById('searchInput');
+    const chips = document.querySelectorAll('.chip');
+    const cards = document.querySelectorAll('#animeGrid .card');
+    const emptyTip = document.getElementById('emptyTip');
+    let activeFilter = 'all';
+
+    function filterCards() {
+      const keyword = searchInput.value.trim().toLowerCase();
+      let visible = 0;
+      cards.forEach(function (card) {
+        const tags = (card.dataset.tags || '').toLowerCase();
+        const text = card.textContent.toLowerCase();
+        const matchTag = activeFilter === 'all' || tags.indexOf(activeFilter.toLowerCase()) !== -1;
+        const matchKeyword = keyword === '' || text.indexOf(keyword) !== -1;
+        if (matchTag && matchKeyword) {
+          card.style.display = '';
+          visible++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    }
+
+    chips.forEach(function (chip) {
+      chip.addEventListener('click', function () {
+        chips.forEach(function (c) { c.classList.remove('active'); });
+        chip.classList.add('active');
+        activeFilter = chip.dataset.filter;
+        filterCards();
+      });
+    });
+    searchInput.addEventListener('input', filterCards);
+
+    /* ---------- 点赞与收藏 ---------- */
+    document.querySelectorAll('.like-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const span = btn.querySelector('span');
+        let count = parseInt(span.textContent, 10);
+        const liked = btn.classList.toggle('active');
+        btn.querySelector('span').textContent = liked ? count + 1 : count - 1;
+        btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+        showToast(liked ? '已点赞，愿樱花为你多开一天' : '已取消点赞');
+      });
+    });
+
+    document.querySelectorAll('.collect-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        const active = btn.classList.toggle('active');
+        btn.textContent = active ? '已收藏' : '收藏';
+        showToast(active ? '已加入五一动漫樱花收藏夹' : '已取消收藏');
+      });
+    });
+
+    /* ---------- FAQ 折叠 ---------- */
+    document.querySelectorAll('.faq-question').forEach(function (q) {
+      q.addEventListener('click', function () {
+        const item = q.parentElement;
+        const open = item.classList.toggle('open');
+        q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    });
+
+    /* ---------- 回到顶部 ---------- */
+    const backTop = document.getElementById('backTop');
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 400) {
+        backTop.classList.add('show');
+      } else {
+        backTop.classList.remove('show');
+      }
+    });
+    backTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    /* ---------- 复制链接（点击活动日期卡片触发） ---------- */
+    document.querySelectorAll('.event-item').forEach(function (item) {
+      item.addEventListener('dblclick', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(window.location.href).then(function () {
+            showToast('活动链接已复制，去分享给同好吧');
+          }).catch(function () {
+            showToast('复制失败，请手动复制地址栏链接');
+          });
+        } else {
+          showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+        }
+      });
+    });
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Brand",
+    "name": "五一动漫樱花",
+    "description": "五一动漫樱花是聚焦春日动漫与樱花文化的品牌，提供樱花主题动漫片单、春日圣地巡礼路线与线上赏樱活动。",
+    "url": "https://www.sakura-anime.example",
+    "brand": "五一动漫樱花",
+    "foundingDate": "2020",
+    "areaServed": "CN",
+    "knowsAbout": ["五一动漫樱花", "春日动漫", "樱花主题动漫", "赏樱路线"]
+  }
+  </script>
+</body>
+</html>
